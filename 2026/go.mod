@@ -1,4 +1,4 @@
-module github.com/Som3/adventofcode2026
+module github.com/Som3/adventofcode
 
 go 1.27.4
 
